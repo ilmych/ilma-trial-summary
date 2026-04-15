@@ -153,7 +153,7 @@
   </header>
 
   <div class="thesis">
-    Learning outcomes are downstream of content quality, measurement infrastructure, and team capacity. In the last three months, I built or accelerated all three &mdash; including tools that now let guides give students feedback on tests they take on <em>other</em> platforms, extending Timeback's reach beyond its own content. Courses went live in mid-March, so hard outcome data is still pending. The leading indicators are the strongest we've had.
+    Learning outcomes are downstream of content quality, measurement infrastructure, and team capacity. In the last three months, I built or accelerated all three &mdash; including tools that now let us give students feedback on tests they take on <em>other</em> platforms, extending Timeback's reach beyond its own content. Courses went live in mid-March, so hard outcome data is still pending. The leading indicators are the strongest we've had.
   </div>
 
   <div class="numbers">
@@ -170,7 +170,7 @@
       <div class="label">AP subjects on the question-gen API</div>
     </div>
     <div class="number">
-      <div class="val">1,000+</div>
+      <div class="val">500+</div>
       <div class="label">learners on rebuilt 3&ndash;12 reading</div>
     </div>
     <div class="number">
@@ -187,11 +187,11 @@
     </div>
     <div class="item">
       <div class="title">AP Chemistry + AP Microeconomics</div>
-      <div class="desc">Launched in parallel with AP Bio live. 11 generators for AP Micro, full MCQ pipeline for AP Chem, MCQ API service with 38 QC checks (12 deterministic, 16 AlphaTok, 10 LLM).</div>
+      <div class="desc">Launched in parallel with AP Bio. Full generators for AP Micro, full MCQ & FRQ pipeline for AP Chem, MCQ API service with 38 QC checks (12 deterministic, 16 AlphaTok, 10 LLM).</div>
     </div>
     <div class="item">
       <div class="title">3&ndash;12 Reading rebuild &mdash; 10 courses</div>
-      <div class="desc">6 Alpha-Read courses (Andy's direct ask; 5 builds in 10 hours solo, selected via 7-dimension rubric across 4 LLM evaluators, 8,164 MCQs at 100% InceptBench pass) + 4 G9&ndash;12 reading courses (3-day weekend push, 37+ commits on build day). 1,000+ learners served.</div>
+      <div class="desc">6 Alpha-Read courses (Andy's direct ask; 5 builds in 10 hours solo, selected via 7-dimension rubric across 4 LLM evaluators, 8,164 MCQs at 100% InceptBench pass) + 4 G9&ndash;12 reading courses (3-day weekend push, 37+ commits on build day). 500+ learners served.</div>
     </div>
     <div class="item">
       <div class="title">Test builder + question-gen API</div>
@@ -199,7 +199,7 @@
     </div>
     <div class="item">
       <div class="title">Student testing dashboard</div>
-      <div class="desc">Andy's ask on Thursday, shipped Friday as a GitHub Pages preview (student view + curriculum view, question-level breakdowns, MCQ / FRQ AP score display). Now used to give students actionable feedback on tests they take on <em>other platforms</em>, not just Timeback &mdash; extending reach well beyond our own content.</div>
+      <div class="desc">Andy's ask on Thursday, shipped Friday as a GitHub Pages preview (student view + curriculum view, question-level breakdowns, MCQ / FRQ AP score display). Pieces implemented into Andy's dashboard used to give students actionable feedback on tests they take on <em>other platforms</em>, not just Timeback &mdash; extending reach well beyond our own content.</div>
     </div>
     <div class="item">
       <div class="title">Timeback plugin for Claude Code</div>
@@ -220,9 +220,8 @@
   <section>
     <h2>Team &amp; org</h2>
     <ul class="tight">
-      <li><strong>Delegation.</strong> XP calibration to Akshit (282 items shipped), practice exam fixes to Ronan, evaluation tasks to Alexandru and Dilawar. Team standard established: proposals require RICE scoring and quantified outcomes.</li>
+      <li><strong>Delegation.</strong> Bridge between other platforms and Timeback to Akshit and Ronan, bug fixes to Ronan. Team standard established: proposals require RICE scoring and quantified outcomes.</li>
       <li><strong>Stepped up during HS leadership exodus.</strong> When 3 HS leaders departed in a single week, became the primary technical partner without being asked to expand scope &mdash; delivered MCQ API, platform guide, and architecture recommendations on demand.</li>
-      <li><strong>API architecture direction.</strong> Presented to dev team during HS all-hands at Andy's request. Recommended PATCH over PUT to prevent data loss on partial updates, and simplifying XML-in-JSON payloads. Set technical direction for the platform's next iteration.</li>
     </ul>
   </section>
 
@@ -241,7 +240,7 @@
   <section>
     <h2>What's next as Head of Incept</h2>
     <ul class="tight">
-      <li><strong>43 AP courses in one place, all at the quality of AP Bio.</strong> No other platform in the world offers this today. Timeback can be the one that does.</li>
+      <li><strong>43 AP courses in one place, all at the minimum quality of AP Bio.</strong> No other platform in the world offers this today. Timeback can be the one that does.</li>
       <li><strong>Make this role obsolete.</strong> The end state I'm building toward is one where the content engine runs itself &mdash; generation, QC, delivery, calibration &mdash; so the Head of Incept role evolves into expansion and ultra-major troubleshooting, not day-to-day operation.</li>
       <li><strong>Extend the self-improving loop across the team.</strong> The overnight memory ingestion works for my agents. Next is scaling that pattern so every member of the team gets compounding leverage from their work, not just me.</li>
       <li><strong>Outcomes as the bar, not deliverables.</strong> As hard test-score data starts landing, shift the org's definition of success from "what did we ship" to "how are students actually performing" &mdash; and hold our pipelines accountable to that.</li>

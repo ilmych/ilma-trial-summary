@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Head of Incept — Trial Summary</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { font-size: 17px; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    background: #fafaf7;
+    color: #1a1a1a;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 72px 24px 120px;
+  }
+  header {
+    margin-bottom: 56px;
+    border-bottom: 1px solid #e5e5e0;
+    padding-bottom: 28px;
+  }
+  header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+  }
+  header .meta {
+    color: #666;
+    font-size: 0.95rem;
+  }
+  .thesis {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    color: #1a1a1a;
+    margin-bottom: 64px;
+    padding-left: 20px;
+    border-left: 3px solid #8b2e2e;
+  }
+  .numbers {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 28px;
+    margin-bottom: 72px;
+  }
+  .number .val {
+    font-size: 2.1rem;
+    font-weight: 700;
+    color: #8b2e2e;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+  .number .label {
+    font-size: 0.85rem;
+    color: #666;
+    margin-top: 6px;
+    line-height: 1.4;
+  }
+  section {
+    margin-bottom: 56px;
+  }
+  section h2 {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #8b2e2e;
+    margin-bottom: 24px;
+  }
+  .item {
+    margin-bottom: 22px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #ececea;
+  }
+  .item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 0;
+  }
+  .item .title {
+    font-weight: 600;
+    font-size: 1.05rem;
+    margin-bottom: 6px;
+  }
+  .item .desc {
+    color: #333;
+    font-size: 0.98rem;
+    line-height: 1.55;
+  }
+  ul.tight {
+    list-style: none;
+    padding: 0;
+  }
+  ul.tight li {
+    padding: 14px 0;
+    border-bottom: 1px solid #ececea;
+    font-size: 0.98rem;
+    line-height: 1.55;
+  }
+  ul.tight li:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+  ul.tight strong {
+    font-weight: 600;
+  }
+  blockquote {
+    font-size: 1.08rem;
+    line-height: 1.5;
+    font-style: italic;
+    color: #1a1a1a;
+    padding: 14px 0 14px 20px;
+    border-left: 3px solid #8b2e2e;
+    margin-bottom: 22px;
+  }
+  blockquote:last-child {
+    margin-bottom: 0;
+  }
+  blockquote .attrib {
+    display: block;
+    font-style: normal;
+    font-size: 0.82rem;
+    color: #666;
+    margin-top: 10px;
+  }
+  footer {
+    margin-top: 72px;
+    padding-top: 28px;
+    border-top: 1px solid #e5e5e0;
+    color: #666;
+    font-size: 0.85rem;
+  }
+  @media (max-width: 600px) {
+    main { padding: 48px 20px 80px; }
+    header h1 { font-size: 2rem; }
+    .thesis { font-size: 1.05rem; }
+    .number .val { font-size: 1.8rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Head of Incept</h1>
+    <div class="meta">Promotion trial summary &middot; January 19 &ndash; April 19, 2026 &middot; Ilma Cohadzic</div>
+  </header>
+
+  <div class="thesis">
+    Learning outcomes are downstream of content quality, measurement infrastructure, and team capacity. In the last three months, I built or accelerated all three &mdash; including tools that now let guides give students feedback on tests they take on <em>other</em> platforms, extending Timeback's reach beyond its own content. Courses went live in mid-March, so hard outcome data is still pending. The leading indicators are the strongest we've had.
+  </div>
+
+  <div class="numbers">
+    <div class="number">
+      <div class="val">13</div>
+      <div class="label">courses built or rebuilt</div>
+    </div>
+    <div class="number">
+      <div class="val">~20k</div>
+      <div class="label">questions shipped</div>
+    </div>
+    <div class="number">
+      <div class="val">11</div>
+      <div class="label">AP subjects on the question-gen API</div>
+    </div>
+    <div class="number">
+      <div class="val">1,000+</div>
+      <div class="label">learners on rebuilt 3&ndash;12 reading</div>
+    </div>
+    <div class="number">
+      <div class="val">2</div>
+      <div class="label">external consumers of QC / gen APIs</div>
+    </div>
+  </div>
+
+  <section>
+    <h2>Delivered</h2>
+    <div class="item">
+      <div class="title">AP Biology &mdash; zero to live with students in 4 weeks</div>
+      <div class="desc">Built from scratch: content extraction across 6 sources, 186 EK-level articles, 644 FRQs, MCQ pipeline, video pipeline, QTI assembly, LMS deployment. 8 units, 60 topics, 909 concepts, ~62 hours of content. Approved by Andy same day as demo; live with 12 students by March 23, replacing Edmentum.</div>
+    </div>
+    <div class="item">
+      <div class="title">AP Chemistry + AP Microeconomics</div>
+      <div class="desc">Launched in parallel with AP Bio live. 11 generators for AP Micro, full MCQ pipeline for AP Chem, MCQ API service with 38 QC checks (12 deterministic, 16 AlphaTok, 10 LLM).</div>
+    </div>
+    <div class="item">
+      <div class="title">3&ndash;12 Reading rebuild &mdash; 10 courses</div>
+      <div class="desc">6 Alpha-Read courses (Andy's direct ask; 5 builds in 10 hours solo, selected via 7-dimension rubric across 4 LLM evaluators, 8,164 MCQs at 100% InceptBench pass) + 4 G9&ndash;12 reading courses (3-day weekend push, 37+ commits on build day). 1,000+ learners served.</div>
+    </div>
+    <div class="item">
+      <div class="title">Test builder + question-gen API</div>
+      <div class="desc">Generates midterm / final tests with MCQs and FRQs across all 11 AP subjects, with CED-prescribed unit weighting. Pulls from a continuously updated question bank and pushes directly to Timeback. Two external consumers: Austin Way (student) using it for his AP cohort with unprompted positive feedback, and a prospect Head of Academics assigned the QC API as his evaluation task by Andy.</div>
+    </div>
+    <div class="item">
+      <div class="title">Student testing dashboard</div>
+      <div class="desc">Andy's ask on Thursday, shipped Friday as a GitHub Pages preview (student view + curriculum view, question-level breakdowns, MCQ / FRQ AP score display). Now used to give students actionable feedback on tests they take on <em>other platforms</em>, not just Timeback &mdash; extending reach well beyond our own content.</div>
+    </div>
+    <div class="item">
+      <div class="title">Timeback plugin for Claude Code</div>
+      <div class="desc">Codifies gotchas and recipes from 60+ fix scripts and 3 AP course builds. Adopted by the academics team so members (and their agents) can self-serve against the Timeback API instead of depending on tribal knowledge.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Quality &amp; process</h2>
+    <ul class="tight">
+      <li><strong>QC calibration wins.</strong> SAT R&amp;W moved from 25% / 37% to 94.5% / 92.8% pass. FRQ moved from 44% to 94%. Video from 0% to 82%. Pattern now repeatable across content types.</li>
+      <li><strong>"Automation over human QC" established as org principle.</strong> After an incident where 3 human reviewers missed ~10 valid issues. Every content type now has automated gates. No skipping, no weakening thresholds to lift pass rates.</li>
+      <li><strong>Self-improving memory loop.</strong> Mistakes my agents make today are ingested into memory overnight so they don't repeat tomorrow. The content engine gets sharper on its own, without me intervening &mdash; a compounding asset, not a perishable one.</li>
+      <li><strong>Curriculum brainlift adopted org-wide.</strong> Andy ordered it distributed to the full academics team as the methodology standard for how we approach course construction.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Team &amp; org</h2>
+    <ul class="tight">
+      <li><strong>Delegation.</strong> XP calibration to Akshit (282 items shipped), practice exam fixes to Ronan, evaluation tasks to Alexandru and Dilawar. Team standard established: proposals require RICE scoring and quantified outcomes.</li>
+      <li><strong>Stepped up during HS leadership exodus.</strong> When 3 HS leaders departed in a single week, became the primary technical partner without being asked to expand scope &mdash; delivered MCQ API, platform guide, and architecture recommendations on demand.</li>
+      <li><strong>API architecture direction.</strong> Presented to dev team during HS all-hands at Andy's request. Recommended PATCH over PUT to prevent data loss on partial updates, and simplifying XML-in-JSON payloads. Set technical direction for the platform's next iteration.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Leading indicators</h2>
+    <blockquote>
+      Timeback has superb questions &mdash; and Ilma should be congratulated for getting this pipeline to work better than I've seen it anywhere in Alpha so far.
+      <span class="attrib">&mdash; Becky, unprompted email review, March 26</span>
+    </blockquote>
+    <blockquote>
+      Thank you so much! Students are loving these MCQs.
+      <span class="attrib">&mdash; Austin Way, student using the question-gen API for his AP cohort, April 15</span>
+    </blockquote>
+  </section>
+
+  <section>
+    <h2>What's next as Head of Incept</h2>
+    <ul class="tight">
+      <li><strong>43 AP courses in one place, all at the quality of AP Bio.</strong> No other platform in the world offers this today. Timeback can be the one that does.</li>
+      <li><strong>Make this role obsolete.</strong> The end state I'm building toward is one where the content engine runs itself &mdash; generation, QC, delivery, calibration &mdash; so the Head of Incept role evolves into expansion and ultra-major troubleshooting, not day-to-day operation.</li>
+      <li><strong>Extend the self-improving loop across the team.</strong> The overnight memory ingestion works for my agents. Next is scaling that pattern so every member of the team gets compounding leverage from their work, not just me.</li>
+      <li><strong>Outcomes as the bar, not deliverables.</strong> As hard test-score data starts landing, shift the org's definition of success from "what did we ship" to "how are students actually performing" &mdash; and hold our pipelines accountable to that.</li>
+    </ul>
+  </section>
+
+  <footer>
+    More detail on any section available on request. Happy to walk through live.
+  </footer>
+</main>
+</body>
+</html>
